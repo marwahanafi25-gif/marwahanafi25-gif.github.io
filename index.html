@@ -34,7 +34,7 @@ nav div{display:flex;gap:24px}
 <header class="hero">
   <div class="stage"><canvas class="ch" id="ch" width="1280" height="720" role="img" aria-label="3D cartoon of Marwa in a black hijab and pink blazer, turning her head to follow the cursor" style="background:url(marwa.jpg) center/cover"></canvas></div>
   <div class="t"><div class="hi">Hi, I'm Marwa</div><h1>Turning<br>data into<br>intelligence.</h1></div>
-  <div class="s"><p>Third-year Artificial Intelligence student at the Faculty of Computers &amp; Information Technology, Innovation University.</p><a class="btn" href="#projects">See my work</a></div>
+  <div class="s"><p>Third-year Artificial Intelligence student at the Faculty of Computers &amp; Information Technology, Innovation University.</p><a class="btn" href="#projects">See my work</a> <button class="btn alt" data-title="The real me" data-imgs="me.jpg">Meet the real me 📸</button></div>
 </header>
 <style>
 section{padding:90px 6vw;max-width:1200px;margin:auto}
@@ -48,7 +48,7 @@ h2{font-size:clamp(30px,5vw,56px);margin-bottom:28px}
 footer{background:var(--ink);color:var(--soft);text-align:center;padding:90px 6vw}
 .links{display:flex;flex-wrap:wrap;justify-content:center;gap:14px}.links a{border:1px solid var(--pink);border-radius:40px;padding:11px 26px;font-weight:600}.links a:hover{background:var(--pink);color:var(--ink)}
 </style>
-<section id="about"><h2>About me</h2><p class="lead">I'm an AI student who likes building things with a team, from data to hardware logic and graphics, and I'm active in university exhibitions and IEEE.</p></section>
+<section id="about"><h2>About me</h2><p class="lead">I'm an AI student who likes building things with a team, from data to hardware logic and graphics, and I'm active in university exhibitions and IEEE events.</p></section>
 <section id="skills"><h2>What I've studied</h2><div class="g">
 <div class="c"><b>SQL</b>Querying and managing data.</div>
 <div class="c"><b>Databases</b>Designing how information is organised.</div>
@@ -60,16 +60,30 @@ footer{background:var(--ink);color:var(--soft);text-align:center;padding:90px 6v
 <div class="c"><b>Computer Architecture</b>How processors are organised and work.</div>
 <div class="c"><b>Software Engineering</b>Planning, building and maintaining software.</div>
 </div></section>
-<section id="projects"><h2>Projects</h2><p style="margin:-12px 0 24px">Team projects presented at two university exhibitions.</p><div class="g">
-<div class="c"><b>Complete CPU</b>A university team project: building a full CPU.</div>
-<div class="c"><b>OS × Computer Graphics</b>A team project connecting operating system concepts with computer graphics.</div>
+<section id="projects"><h2>Projects</h2><p style="margin:-12px 0 24px">Team projects from university exhibitions. Tap a project to see the photos.</p><div class="g big">
+<button class="c p" data-title="Complete CPU" data-imgs="cpu-board.jpg,cpu-team.jpg"><img src="cpu-board.jpg" alt="CPU built on breadboards" loading="lazy"><b>Complete CPU</b>A CPU built in hardware by team "Code and Cave", on breadboards with logic ICs and an Arduino. Student Projects Exhibition 2026.<span>View photos →</span></button>
+<button class="c p" data-title="3D Disk Scheduling Simulator" data-imgs="disk.jpg"><img src="disk.jpg" alt="Marwa holding the certificate for the 3D Disk Scheduling Simulator" loading="lazy" style="object-position:50% 58%"><b>3D Disk Scheduling Simulator</b>An interactive 3D simulation of disk scheduling algorithms (FCFS, SSTF, SCAN, C-SCAN, LOOK and more) with AI optimization. OpenGL, Pygame, NumPy. Exhibition 2025/2026.<span>View photos →</span></button>
 </div></section>
 <section id="courses"><h2>Courses &amp; certificates</h2><div class="g">
+<button class="c p" data-title="Huawei Big Data Associate" data-imgs="bigdata.jpg"><b>Huawei Big Data Associate</b>NTI / Huawei Egyptian Talent Academy. 80 hours, score 98%, July 2026.<span>View certificate →</span></button>
+<button class="c p" data-title="IEEE: Line Follower Robotics Bootcamp" data-imgs="ieee.jpg"><b>IEEE Robotics Bootcamp</b>HR Team &amp; Executive Committee member, Line Follower Bootcamp &amp; Competition, August 2026.<span>View certificate →</span></button>
+<button class="c p" data-title="First Student Forum" data-imgs="forum.jpg"><b>First Student Forum</b>Certificate of participation, Innovation University.<span>View photo →</span></button>
 <div class="c"><b>ITI</b>Fundamentals of AI, Level 1</div>
-<div class="c"><b>Huawei &amp; NTI</b>Training course</div>
-<div class="c"><b>Exhibition certificate</b>Awarded for university project work.</div>
-<div class="c"><b>IEEE</b>Helped organise IEEE at university and received a certificate.</div>
 </div></section>
+<style>
+button{font:inherit;color:inherit;border:0;cursor:pointer}
+.btn.alt{background:var(--pink);color:var(--ink)}
+.p{text-align:left;font:inherit}
+.p span{display:block;margin-top:14px;font-weight:600;color:#a85f66}
+.p img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:14px;margin-bottom:16px;display:block}
+.big{grid-template-columns:repeat(auto-fit,minmax(min(360px,100%),1fr));align-items:start}
+dialog{border:0;border-radius:22px;background:var(--soft);color:var(--ink);padding:18px;width:min(900px,94vw);max-height:90vh;margin:auto;overflow:auto}
+dialog::backdrop{background:#000c}
+dialog header{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:12px;font-weight:600}
+dialog header button{background:var(--ink);color:#fff;border-radius:30px;padding:8px 18px}
+dialog img{display:block;max-width:100%;max-height:74vh;margin:0 auto 12px;border-radius:12px}
+</style>
+<dialog id="dlg"><header><span id="dt"></span><button id="dx">Close ✕</button></header><div id="di"></div></dialog>
 <footer id="contact"><h2>Let's connect</h2><p class="links"><a href="mailto:marwahanafi25@gmail.com">marwahanafi25@gmail.com</a><a href="https://www.linkedin.com/in/marwa-hanafy-a8163a356" target="_blank" rel="noopener">LinkedIn</a><a href="https://github.com/marwahanafi25-gif" target="_blank" rel="noopener">GitHub</a><a href="tel:+201206167800">+20 120 616 7800</a></p></footer>
 <script>
 const cv=document.getElementById('ch'),ctx=cv.getContext('2d');
@@ -85,6 +99,14 @@ if(!calm){for(const e of['pointermove','pointerdown'])addEventListener(e,v=>aim(
   cur+=(target-cur)*.12;const i=Math.round(cur*(N-1));
   if(i!==last&&fr[i].complete&&fr[i].naturalWidth){ctx.drawImage(fr[i],0,0,1280,720);last=i}
   requestAnimationFrame(tick)})(0);
+
+const dlg=document.getElementById('dlg'),di=document.getElementById('di');
+document.querySelectorAll('[data-imgs]').forEach(b=>b.addEventListener('click',()=>{
+  document.getElementById('dt').textContent=b.dataset.title;
+  di.replaceChildren(...b.dataset.imgs.split(',').map(n=>Object.assign(new Image(),{src:n,alt:b.dataset.title})));
+  dlg.showModal();dlg.scrollTop=0}));
+document.getElementById('dx').onclick=()=>dlg.close();
+dlg.addEventListener('click',e=>{if(e.target===dlg)dlg.close()});
 </script>
 </body>
 </html>
