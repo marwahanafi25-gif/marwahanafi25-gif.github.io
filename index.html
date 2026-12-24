@@ -74,7 +74,7 @@ footer{background:var(--ink);color:var(--soft);text-align:center;padding:90px 6v
 <script>
 const cv=document.getElementById('ch'),ctx=cv.getContext('2d');
 const N=55,FRONT=21/(N-1),calm=matchMedia('(prefers-reduced-motion: reduce)').matches;
-const fr=Array.from({length:N},(_,i)=>{const m=new Image();m.src='f/'+i+'.jpg';return m});
+const fr=Array.from({length:N},(_,i)=>{const m=new Image();m.src=i+'.jpg';return m});
 let target=FRONT,cur=FRONT,last=-1,moved=0;
 // screen centre = looking straight ahead; edges = fully turned
 function aim(x){moved=performance.now();target=x<.5?x*2*FRONT:FRONT+(x-.5)*2*(1-FRONT)}
