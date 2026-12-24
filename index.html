@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Marwa Ibrahim — Portfolio</title>
+<meta name="claude:search" content="A one-page student portfolio for Marwa Ibrahim Hanafy, an artificial intelligence student. A 3D cartoon character turns her head to follow the cursor, above sections for skills, projects, courses and contact, in a cream and pink design.">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@800;900&family=Great+Vibes&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#efe8da;--ink:#1d1b1c;--pink:#d99a9c;--soft:#fbf7ef}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font:400 16px/1.6 Inter,sans-serif}
+h1,h2{font-family:Archivo,sans-serif;text-transform:uppercase;line-height:1;letter-spacing:-.02em}
+a{color:inherit;text-decoration:none}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<style>
+nav{position:fixed;inset:0 0 auto;z-index:5;display:flex;justify-content:space-between;align-items:center;padding:16px 4vw;backdrop-filter:blur(10px);background:#efe8dabb;font-weight:600;font-size:14px}
+nav div{display:flex;gap:24px}
+.hero{position:relative;height:100vh;height:100svh;min-height:560px;overflow:hidden;perspective:1200px}
+.stage{position:absolute;left:50%;bottom:0;width:max(100%,900px);max-width:calc(88svh * 16 / 9);aspect-ratio:16/9;transform:translateX(-50%)}
+.ch{width:100%;height:100%;object-fit:cover;display:block;transform-origin:50% 100%;transition:transform .25s ease-out;-webkit-mask:linear-gradient(90deg,transparent,#000 18%,#000 82%,transparent),linear-gradient(transparent,#000 8%);-webkit-mask-composite:source-in;mask:linear-gradient(90deg,transparent,#000 18%,#000 82%,transparent),linear-gradient(transparent,#000 8%);mask-composite:intersect}
+.t{position:absolute;left:4vw;bottom:9vh;z-index:2}
+.t h1{font-size:clamp(30px,3.5vw,58px)}
+.s{position:absolute;right:4vw;bottom:9vh;width:min(250px,22vw);z-index:2;font-size:14px}
+.hi{font:400 clamp(30px,3vw,48px) 'Great Vibes',cursive;color:#a85f66}
+.btn{display:inline-block;margin-top:14px;background:var(--ink);color:#fff;padding:11px 24px;border-radius:40px;font-weight:600}
+@media (max-width:860px){nav{font-size:13px}nav div{gap:12px}nav b{display:none}.hero{height:auto;display:flex;flex-direction:column;padding-top:70px}.stage{position:relative;left:auto;transform:none;width:100%;max-width:none;aspect-ratio:1/1;order:-1}.t,.s{position:static;width:auto;padding:0 6vw}.t h1{font-size:11vw}.s{padding-block:14px 40px}}
+</style>
+<nav><b>MARWA.</b><div><a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#courses">Courses</a><a href="#contact">Contact</a></div></nav>
+<header class="hero">
+  <div class="stage"><canvas class="ch" id="ch" width="1280" height="720" role="img" aria-label="3D cartoon of Marwa in a black hijab and pink blazer, turning her head to follow the cursor" style="background:url(marwa.jpg) center/cover"></canvas></div>
+  <div class="t"><div class="hi">Hi, I'm Marwa</div><h1>Turning<br>data into<br>intelligence.</h1></div>
+  <div class="s"><p>Third-year Artificial Intelligence student at the Faculty of Computers &amp; Information Technology, Innovation University.</p><a class="btn" href="#projects">See my work</a></div>
+</header>
+<style>
+section{padding:90px 6vw;max-width:1200px;margin:auto}
+h2{font-size:clamp(30px,5vw,56px);margin-bottom:28px}
+.lead{font-size:clamp(20px,2.4vw,28px);max-width:30ch;line-height:1.4}
+.g{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px}
+.c{background:var(--soft);border-radius:22px;padding:26px;transition:transform .2s,background .2s}
+.c:hover{transform:translateY(-6px);background:#f3d9d6}
+.c b{display:block;font-size:20px;margin-bottom:6px}
+.soon{border:2px dashed var(--pink);background:none;min-height:180px}
+footer{background:var(--ink);color:var(--soft);text-align:center;padding:90px 6vw}
+.links{display:flex;flex-wrap:wrap;justify-content:center;gap:14px}.links a{border:1px solid var(--pink);border-radius:40px;padding:11px 26px;font-weight:600}.links a:hover{background:var(--pink);color:var(--ink)}
+</style>
+<section id="about"><h2>About me</h2><p class="lead">I'm an AI student who likes building things with a team, from data to hardware logic and graphics, and I'm active in university exhibitions and IEEE.</p></section>
+<section id="skills"><h2>What I've studied</h2><div class="g">
+<div class="c"><b>SQL</b>Querying and managing data.</div>
+<div class="c"><b>Databases</b>Designing how information is organised.</div>
+<div class="c"><b>Data Structures</b>The building blocks of efficient programs.</div>
+<div class="c"><b>Big Data</b>Working with data at large scale.</div>
+<div class="c"><b>Data Visualization</b>Making numbers tell a clear story.</div>
+<div class="c"><b>Operating Systems</b>How computers manage processes and resources.</div>
+<div class="c"><b>Computer Graphics</b>Creating visuals with code.</div>
+<div class="c"><b>Computer Architecture</b>How processors are organised and work.</div>
+<div class="c"><b>Software Engineering</b>Planning, building and maintaining software.</div>
+</div></section>
+<section id="projects"><h2>Projects</h2><p style="margin:-12px 0 24px">Team projects presented at two university exhibitions.</p><div class="g">
+<div class="c"><b>Complete CPU</b>A university team project: building a full CPU.</div>
+<div class="c"><b>OS × Computer Graphics</b>A team project connecting operating system concepts with computer graphics.</div>
+</div></section>
+<section id="courses"><h2>Courses &amp; certificates</h2><div class="g">
+<div class="c"><b>ITI</b>Fundamentals of AI, Level 1</div>
+<div class="c"><b>Huawei &amp; NTI</b>Training course</div>
+<div class="c"><b>Exhibition certificate</b>Awarded for university project work.</div>
+<div class="c"><b>IEEE</b>Helped organise IEEE at university and received a certificate.</div>
+</div></section>
+<footer id="contact"><h2>Let's connect</h2><p class="links"><a href="mailto:marwahanafi25@gmail.com">marwahanafi25@gmail.com</a><a href="https://www.linkedin.com/in/marwa-hanafy-a8163a356" target="_blank" rel="noopener">LinkedIn</a><a href="https://github.com/marwahanafi25-gif" target="_blank" rel="noopener">GitHub</a><a href="tel:+201206167800">+20 120 616 7800</a></p></footer>
+<script>
+const cv=document.getElementById('ch'),ctx=cv.getContext('2d');
+const N=55,FRONT=21/(N-1),calm=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const fr=Array.from({length:N},(_,i)=>{const m=new Image();m.src='f/'+i+'.jpg';return m});
+let target=FRONT,cur=FRONT,last=-1,moved=0;
+// screen centre = looking straight ahead; edges = fully turned
+function aim(x){moved=performance.now();target=x<.5?x*2*FRONT:FRONT+(x-.5)*2*(1-FRONT)}
+if(!calm){for(const e of['pointermove','pointerdown'])addEventListener(e,v=>aim(Math.min(1,Math.max(0,v.clientX/innerWidth))));
+  addEventListener('touchmove',v=>aim(v.touches[0].clientX/innerWidth),{passive:true})}
+(function tick(t){
+  if(!calm&&matchMedia('(hover: none)').matches&&t-moved>2500)aim(.5+.4*Math.sin(t/1400)),moved=0;
+  cur+=(target-cur)*.12;const i=Math.round(cur*(N-1));
+  if(i!==last&&fr[i].complete&&fr[i].naturalWidth){ctx.drawImage(fr[i],0,0,1280,720);last=i}
+  requestAnimationFrame(tick)})(0);
+</script>
+</body>
+</html>
